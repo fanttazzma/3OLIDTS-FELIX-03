@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3OLIDTS-FELIX-03", "3OLIDTS-FELIX-03\3OLIDTS-FELIX-03.csproj", "{41702F05-25A3-432E-8AEF-C83959CFEAC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{41702F05-25A3-432E-8AEF-C83959CFEAC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{41702F05-25A3-432E-8AEF-C83959CFEAC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{41702F05-25A3-432E-8AEF-C83959CFEAC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{41702F05-25A3-432E-8AEF-C83959CFEAC5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6B230FC8-78A2-4E1C-84D3-94B1B9935818}
+	EndGlobalSection
+EndGlobal
