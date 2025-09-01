@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
             this.TEMPERATURA = new System.Windows.Forms.Label();
             this.lbCelsius = new System.Windows.Forms.Label();
             this.lbFarenheit = new System.Windows.Forms.Label();
@@ -38,16 +37,14 @@
             this.tbKelvin = new System.Windows.Forms.TextBox();
             this.btCalcular = new System.Windows.Forms.Button();
             this.btLimpiar = new System.Windows.Forms.Button();
-            this.pbxd = new System.Windows.Forms.PictureBox();
-            ((System.ComponentModel.ISupportInitialize)(this.pbxd)).BeginInit();
             this.SuspendLayout();
             // 
             // TEMPERATURA
             // 
             this.TEMPERATURA.AutoSize = true;
-            this.TEMPERATURA.BackColor = System.Drawing.SystemColors.InactiveCaptionText;
+            this.TEMPERATURA.BackColor = System.Drawing.SystemColors.ControlDarkDark;
             this.TEMPERATURA.Font = new System.Drawing.Font("Microsoft Sans Serif", 18F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.TEMPERATURA.ForeColor = System.Drawing.Color.Maroon;
+            this.TEMPERATURA.ForeColor = System.Drawing.Color.White;
             this.TEMPERATURA.Location = new System.Drawing.Point(296, 97);
             this.TEMPERATURA.Name = "TEMPERATURA";
             this.TEMPERATURA.Size = new System.Drawing.Size(244, 36);
@@ -57,9 +54,9 @@
             // lbCelsius
             // 
             this.lbCelsius.AutoSize = true;
-            this.lbCelsius.BackColor = System.Drawing.SystemColors.Desktop;
+            this.lbCelsius.BackColor = System.Drawing.SystemColors.Highlight;
             this.lbCelsius.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbCelsius.ForeColor = System.Drawing.Color.Maroon;
+            this.lbCelsius.ForeColor = System.Drawing.Color.White;
             this.lbCelsius.Location = new System.Drawing.Point(222, 243);
             this.lbCelsius.Name = "lbCelsius";
             this.lbCelsius.Size = new System.Drawing.Size(135, 32);
@@ -70,9 +67,9 @@
             // lbFarenheit
             // 
             this.lbFarenheit.AutoSize = true;
-            this.lbFarenheit.BackColor = System.Drawing.SystemColors.Desktop;
+            this.lbFarenheit.BackColor = System.Drawing.SystemColors.Highlight;
             this.lbFarenheit.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbFarenheit.ForeColor = System.Drawing.Color.Maroon;
+            this.lbFarenheit.ForeColor = System.Drawing.Color.White;
             this.lbFarenheit.Location = new System.Drawing.Point(222, 294);
             this.lbFarenheit.Name = "lbFarenheit";
             this.lbFarenheit.Size = new System.Drawing.Size(172, 32);
@@ -83,9 +80,9 @@
             // lbKelvin
             // 
             this.lbKelvin.AutoSize = true;
-            this.lbKelvin.BackColor = System.Drawing.SystemColors.Desktop;
+            this.lbKelvin.BackColor = System.Drawing.SystemColors.Highlight;
             this.lbKelvin.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lbKelvin.ForeColor = System.Drawing.Color.Maroon;
+            this.lbKelvin.ForeColor = System.Drawing.Color.White;
             this.lbKelvin.Location = new System.Drawing.Point(222, 342);
             this.lbKelvin.Name = "lbKelvin";
             this.lbKelvin.Size = new System.Drawing.Size(114, 32);
@@ -94,7 +91,7 @@
             // 
             // tbCelsius
             // 
-            this.tbCelsius.BackColor = System.Drawing.SystemColors.InfoText;
+            this.tbCelsius.BackColor = System.Drawing.SystemColors.Highlight;
             this.tbCelsius.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tbCelsius.ForeColor = System.Drawing.Color.Maroon;
             this.tbCelsius.Location = new System.Drawing.Point(477, 237);
@@ -106,7 +103,7 @@
             // 
             // tbFarenheit
             // 
-            this.tbFarenheit.BackColor = System.Drawing.SystemColors.InactiveCaptionText;
+            this.tbFarenheit.BackColor = System.Drawing.SystemColors.Highlight;
             this.tbFarenheit.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tbFarenheit.ForeColor = System.Drawing.Color.Maroon;
             this.tbFarenheit.Location = new System.Drawing.Point(477, 288);
@@ -117,7 +114,7 @@
             // 
             // tbKelvin
             // 
-            this.tbKelvin.BackColor = System.Drawing.SystemColors.MenuText;
+            this.tbKelvin.BackColor = System.Drawing.SystemColors.Highlight;
             this.tbKelvin.Font = new System.Drawing.Font("Microsoft Sans Serif", 16.2F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.tbKelvin.ForeColor = System.Drawing.Color.Maroon;
             this.tbKelvin.Location = new System.Drawing.Point(477, 336);
@@ -128,8 +125,8 @@
             // 
             // btCalcular
             // 
-            this.btCalcular.BackColor = System.Drawing.Color.Black;
-            this.btCalcular.ForeColor = System.Drawing.Color.Maroon;
+            this.btCalcular.BackColor = System.Drawing.Color.Green;
+            this.btCalcular.ForeColor = System.Drawing.Color.White;
             this.btCalcular.Location = new System.Drawing.Point(285, 444);
             this.btCalcular.Name = "btCalcular";
             this.btCalcular.Size = new System.Drawing.Size(103, 49);
@@ -140,8 +137,8 @@
             // 
             // btLimpiar
             // 
-            this.btLimpiar.BackColor = System.Drawing.SystemColors.Desktop;
-            this.btLimpiar.ForeColor = System.Drawing.Color.Maroon;
+            this.btLimpiar.BackColor = System.Drawing.Color.Green;
+            this.btLimpiar.ForeColor = System.Drawing.Color.White;
             this.btLimpiar.Location = new System.Drawing.Point(456, 444);
             this.btLimpiar.Name = "btLimpiar";
             this.btLimpiar.Size = new System.Drawing.Size(103, 49);
@@ -150,22 +147,12 @@
             this.btLimpiar.UseVisualStyleBackColor = false;
             this.btLimpiar.Click += new System.EventHandler(this.btLimpiar_Click);
             // 
-            // pbxd
-            // 
-            this.pbxd.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("pbxd.BackgroundImage")));
-            this.pbxd.Location = new System.Drawing.Point(651, 39);
-            this.pbxd.Name = "pbxd";
-            this.pbxd.Size = new System.Drawing.Size(253, 217);
-            this.pbxd.TabIndex = 9;
-            this.pbxd.TabStop = false;
-            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
+            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(938, 726);
-            this.Controls.Add(this.pbxd);
             this.Controls.Add(this.btLimpiar);
             this.Controls.Add(this.btCalcular);
             this.Controls.Add(this.tbKelvin);
@@ -178,7 +165,6 @@
             this.Name = "Form1";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
-            ((System.ComponentModel.ISupportInitialize)(this.pbxd)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -195,7 +181,6 @@
         private System.Windows.Forms.TextBox tbKelvin;
         private System.Windows.Forms.Button btCalcular;
         private System.Windows.Forms.Button btLimpiar;
-        private System.Windows.Forms.PictureBox pbxd;
     }
 }
 
